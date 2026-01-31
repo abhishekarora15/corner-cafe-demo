@@ -1,0 +1,29 @@
+# Node and build
+node_modules/
+dist/
+.cache/
+.build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vercel / local setup
+.vercel/
+.env
+.env.local
+
+# Logs
+npm-debug.log
+yarn-debug.log
+
+# Editor
+.vscode/
+
+# Assets
+assets/*.psd
+assets/*.xcf
+assets/icon-*.png
+
+# Misc
+*.log
