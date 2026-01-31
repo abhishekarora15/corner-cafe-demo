@@ -36,4 +36,4 @@ This is a mobile-first, production-ready website scaffold for **The Corner Café
 
 ---
 
-If you want, I can add a light build pipeline (Sass, autoprefixer, minification) and a small deployment config.
+If you want, I can add a light build pipeline (Sass, autoprefixer, minification) and a small deployment config.# corner-cafe-demo
